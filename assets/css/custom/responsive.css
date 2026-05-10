@@ -1,0 +1,1897 @@
+* {
+    box-sizing: border-box;
+}
+
+/* CSS VARIABLES FOR PER BREAKPOINT */
+
+@media (max-width: 1799px) {
+    :root {
+        --container-big: 1599px;
+        --container-mid: 1400px;
+        --container-small: 1200px;
+    }
+}
+
+@media (max-width: 1699px) {
+    :root {
+        --container-big: 100%;
+        --container-mid: 1399px;
+        --container-small: 1100px;
+    }
+}
+
+@media (max-width: 1499px) {
+    :root {
+        --container-big: 100%;
+        --container-mid: 1299px;
+        --container-small: 992px;
+    }
+}
+
+@media (max-width: 1399px) {
+    :root {
+        --container-big: 100%;
+        --container-mid: 1099px;
+        --container-small: 900px;
+    }
+}
+
+@media (max-width: 1299px) {
+    :root {
+        --container-big: 100%;
+        --container-mid: 960px;
+        --container-small: 800px;
+    }
+}
+
+@media (max-width: 1199px) {
+    :root {
+        --container-big: 100%;
+        --container-mid: 100%;
+        --container-small: 100%;
+    }
+}
+
+
+/* For 1699px — Large desktops */
+
+@media (min-width: 1699px) and (max-width: 1799px) {
+    .header-wrapper {
+        height: 140px;
+    }
+
+    .hero-content {
+        padding: 0 60px;
+    }
+
+    .hero-carousel {
+        width: calc(100% + 60px);
+        margin-right: -60px;
+        padding-top: 24px;
+    }
+
+    .hero-text {
+        padding-top: 40px;
+        padding-right: 40px;
+    }
+
+    .hero-text h1 {
+        font-size: 50px;
+        line-height: 1.1;
+        font-weight: 700;
+
+    }
+
+    .hero-text svg {
+        width: 320px;
+        height: auto;
+    }
+
+    .hero-benifit {
+        gap: 22px;
+        padding-bottom: 20px;
+        align-items: flex-start;
+    }
+
+    .hero-benifit .herotext-img {
+        max-width: 105px;
+        width: 100%;
+        padding-top: 55px;
+        flex-shrink: 0;
+    }
+
+    .hero-benifit .hero-benifit-text {
+        padding-top: 90px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 74px;
+        line-height: 1;
+        font-weight: 800;
+    }
+
+    .hero-benifit h6 {
+        font-size: 20px;
+        line-height: 1.5;
+        max-width: 420px;
+    }
+
+    .hero-button {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .hero-button .btn-outline-info {
+        padding: 15px 24px;
+        font-size: 20px;
+        border-radius: 10px;
+    }
+
+    .hero-button .btn-warning {
+        padding: 15px 26px;
+        font-size: 20px;
+        border-radius: 10px;
+    }
+
+    .hero-button svg {
+        width: 22px;
+        height: auto;
+    }
+
+    .hero-carousel-img,
+    .hero-owl-carousel .item img,
+    .productimg-wrapper {
+        border-radius: 18px;
+    }
+
+    .hero-owl-carousel .owl-dots {
+        left: -32px;
+        gap: 6px;
+    }
+
+    .hero-owl-carousel .owl-dot span {
+        width: 9px;
+        height: 9px;
+    }
+
+    .hero-owl-carousel .owl-dot.active span {
+        width: 9px;
+        height: 42px !important;
+        border-radius: 10px;
+    }
+
+    .productimg-wrapper::before,
+    .productimg-wrapper::after {
+        width: 110px;
+        height: 105px;
+    }
+}
+
+/* For MAX 1599px Screen */
+
+@media (max-width: 1599px) {
+
+    /* --- HEADER --- */
+    .header-wrapper {
+        height: auto;
+    }
+
+    .satabdi-logo {
+        width: 160px;
+        height: auto;
+    }
+
+    /* --- HERO --- */
+    .hero-content {
+        padding: 0 50px;
+    }
+
+    .hero-carousel {
+        width: calc(100% + 50px);
+        margin-right: -50px;
+        padding-top: 20px;
+    }
+
+    .hero-text {
+        padding-top: 40px;
+    }
+
+    .hero-text h1 {
+        font-size: 60px;
+        line-height: 1.15;
+    }
+
+    .hero-benifit {
+        gap: 20px;
+        padding-bottom: 60px;
+        align-items: center;
+    }
+
+    .hero-benifit .herotext-img {
+        padding-top: 40px;
+        max-width: 130px;
+    }
+
+    .hero-benifit .hero-benifit-text {
+        padding-top: 60px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 72px;
+        line-height: 1;
+    }
+
+    .hero-benifit h6 {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .hero-button .btn-outline-info,
+    .hero-button .btn-warning {
+        font-size: 20px;
+        padding: 14px 22px;
+    }
+
+    .hero-carousel-img {
+        border-radius: 14px;
+    }
+
+    .productimg-wrapper::before,
+    .productimg-wrapper::after {
+        width: 100px;
+        height: 100px;
+    }
+
+    .hero-owl-carousel .owl-dots {
+        left: -30px;
+    }
+
+    .hero-owl-carousel .owl-dot.active span {
+        height: 36px !important;
+    }
+
+    /* --- STORY --- */
+    .story-section {
+        padding-top: 100px;
+    }
+
+    .storytext-left h1 {
+        font-size: 34px;
+    }
+
+    .story-count .count-details h1 {
+        font-size: 40px;
+    }
+
+    .story-count .count-details h6 {
+        font-size: 20px;
+    }
+
+    .storytext-left .story-img1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .storytext-right .story-img2 {
+        width: 100%;
+        height: auto;
+    }
+
+    /* --- SERVICE --- */
+    .service-section {
+        padding-top: 110px;
+    }
+
+    .serivceright-box h1 {
+        font-size: 36px;
+        width: 100%;
+        height: auto;
+    }
+
+    .serivceright-box h6 {
+        width: 100%;
+        height: auto;
+    }
+
+    .cardbody-right .service-img {
+        width: 300px;
+        height: auto;
+    }
+
+    /* --- PROGRAMME --- */
+    .programme-section {
+        padding-top: 120px;
+    }
+
+    .programme-content h1 {
+        font-size: 36px;
+    }
+
+    /* --- NEEDY --- */
+    .needypeople-section {
+        max-width: 85%;
+    }
+
+    .needypeople-section .needy-content h2 {
+        font-size: 42px;
+    }
+
+    .needy-content {
+        padding: 44px 100px 88px 100px;
+    }
+}
+
+/* For MAX 1499px Screen */
+
+@media (max-width: 1499px) {
+
+    /* --- HERO --- */
+    .hero-content {
+        padding: 0 40px;
+    }
+
+    .hero-carousel {
+        width: calc(100% + 40px);
+        margin-right: -40px;
+        padding-top: 20px;
+    }
+
+    .hero-text {
+        padding-top: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 54px;
+        line-height: 1.15;
+    }
+
+    .hero-text svg {
+        width: 280px;
+        height: auto;
+    }
+
+    .hero-benifit {
+        gap: 18px;
+        padding-bottom: 50px;
+        align-items: center;
+    }
+
+    .hero-benifit .herotext-img {
+        padding-top: 30px;
+        max-width: 110px;
+    }
+
+    .hero-benifit .hero-benifit-text {
+        padding-top: 50px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 64px;
+        line-height: 1;
+    }
+
+    .hero-benifit h6 {
+        font-size: 17px;
+        line-height: 1.5;
+        max-width: 340px;
+    }
+
+    .hero-button {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .hero-button .btn-outline-info,
+    .hero-button .btn-warning {
+        font-size: 18px;
+        padding: 12px 18px;
+    }
+
+    .hero-button svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .hero-carousel-img {
+        border-radius: 12px;
+    }
+
+    .productimg-wrapper::before,
+    .productimg-wrapper::after {
+        width: 90px;
+        height: 90px;
+    }
+
+    .hero-owl-carousel .owl-dots {
+        left: -25px;
+    }
+
+    .hero-owl-carousel .owl-dot.active span {
+        height: 32px !important;
+    }
+
+    /* --- STORY --- */
+    .story-section {
+        padding-top: 80px;
+    }
+
+    .storytext-left h1 {
+        font-size: 30px;
+    }
+
+    .storytext-left h6 {
+        font-size: 15px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .story-count .count-details h1 {
+        font-size: 36px;
+        width: auto;
+    }
+
+    .story-count .count-details h6 {
+        font-size: 18px;
+        width: auto;
+    }
+
+    .count-details {
+        padding: 20px 15px;
+    }
+
+    .storyright-button .btn-outline-info {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .storytext-right .btn-warning {
+        font-size: 16px;
+        padding: 12px 18px;
+    }
+
+    .storytext-right h6 {
+        font-size: 15px;
+    }
+
+    .storytext-right .story-img2 {
+        width: 100%;
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    /* --- SERVICE --- */
+    .service-section {
+        padding-top: 80px;
+    }
+
+    .serivceleft-box {
+        width: 50%;
+    }
+
+    .serivceright-box {
+        width: 50%;
+    }
+
+    .serviceleft-text {
+        padding-top: 140px;
+    }
+
+    .custom-servicecard {
+        height: auto;
+        min-height: 360px;
+    }
+
+    .cardbody-left {
+        padding-top: 70px;
+        padding-left: 30px;
+    }
+
+    .cardbody-left h6 {
+        font-size: 20px;
+    }
+
+    .cardbody-right .service-img {
+        width: 240px;
+        height: auto;
+    }
+
+    .serivceright-box h1 {
+        font-size: 32px;
+        width: 100%;
+        height: auto;
+    }
+
+    .serivceright-box h6 {
+        width: 100%;
+        height: auto;
+        font-size: 15px;
+    }
+
+    /* --- ACTIVITY --- */
+    .activity-content .activity-inner {
+        padding-top: 80px;
+    }
+
+    .activity-content h1 {
+        font-size: 36px;
+    }
+
+    .activity-section {
+        margin-bottom: 100px;
+    }
+
+    /* --- WHY DONATE --- */
+    .donatorsright-content h1 {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    /* --- PROGRAMME --- */
+    .programme-section {
+        padding-top: 100px;
+    }
+
+    .programme-content h1 {
+        font-size: 32px;
+    }
+
+    .programme-content .programme-owl-carousel h6 {
+        font-size: 19px;
+    }
+
+    /* --- NEEDY --- */
+    .needypeople-section {
+        max-width: 88%;
+    }
+
+    .needypeople-section .needy-content h2 {
+        font-size: 36px;
+    }
+
+    .needy-content {
+        padding: 40px 80px 70px 80px;
+    }
+
+    /* --- FOOTER --- */
+    .quicklink-footer {
+        padding-left: 40px;
+    }
+
+    .footer-content {
+        padding-top: 200px;
+    }
+}
+
+/* For MAX 1399px Screen */
+
+@media (max-width: 1399px) {
+
+    /* --- HEADER --- */
+    .satabdi-logo {
+        width: 140px;
+        height: auto;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    /* --- HERO --- */
+    .hero-content {
+        padding: 0 30px;
+    }
+
+    .hero-carousel {
+        width: calc(100% + 30px);
+        margin-right: -30px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 56px;
+    }
+
+    /* --- STORY --- */
+    .story-count {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .count-details {
+        flex: 1 1 45%;
+    }
+
+    .story-count .count-details h1 {
+        font-size: 32px;
+        width: 100%;
+        height: auto;
+    }
+
+    .story-count .count-details h6 {
+        font-size: 16px;
+        width: 100%;
+        height: auto;
+    }
+
+    /* --- SERVICE --- */
+    .serivceleft-box {
+        width: 48%;
+    }
+
+    .serivceright-box {
+        width: 52%;
+        padding-left: 35px;
+        padding-right: 20px;
+    }
+
+    .serivceright-box h1 {
+        font-size: 28px;
+    }
+
+    .cardbody-right .service-img {
+        width: 200px;
+        height: auto;
+    }
+
+    .customcard-lefticon {
+        width: 100px;
+        height: 100px;
+    }
+
+    .customcard-lefticon svg {
+        width: 54px;
+        height: 54px;
+    }
+
+    /* --- PROGRAMME --- */
+    .programme-owl-carousel {
+        padding-top: 40px;
+        padding-bottom: 80px;
+    }
+
+    /* --- FOOTER --- */
+    .footer-section .footer-contact p {
+        font-size: 16px;
+    }
+
+    .quicklink-footer {
+        padding-left: 20px;
+    }
+
+    .footer-content {
+        padding-top: 180px;
+    }
+}
+
+/* For MAX 1299px Screen */
+
+@media (max-width: 1299px) {
+
+    /* --- HEADER --- */
+    .satabdi-logo {
+        width: 130px;
+        height: auto;
+    }
+
+    /* --- HERO --- */
+    .hero-content {
+        padding: 0 20px;
+    }
+
+    .hero-carousel {
+        width: calc(100% + 20px);
+        margin-right: -20px;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 50px;
+    }
+
+    .hero-benifit h6 {
+        font-size: 15px;
+        max-width: 280px;
+    }
+
+    .hero-button .btn-outline-info,
+    .hero-button .btn-warning {
+        font-size: 16px;
+        padding: 10px 14px;
+    }
+
+    /* --- SERVICE --- */
+    .service-section .row.g-0 {
+        flex-wrap: wrap;
+    }
+
+    .serivceleft-box {
+        width: 100%;
+        order: 2;
+    }
+
+    .serivceright-box {
+        width: 100%;
+        order: 1;
+        height: auto;
+        padding: 40px;
+        border-radius: 0;
+    }
+
+    .serivceright-box::before {
+        display: none;
+    }
+
+    .serivceright-box h1 {
+        font-size: 32px;
+        width: 100%;
+    }
+
+    .serviceleft-text {
+        padding-top: 40px;
+    }
+
+    .custom-servicecard {
+        border-radius: 20px;
+        height: auto;
+        min-height: unset;
+    }
+
+    .cardbody-right .service-img {
+        width: 180px;
+    }
+
+    /* --- NEEDY --- */
+    .needypeople-section {
+        max-width: 92%;
+    }
+
+    .needy-content {
+        padding: 40px 60px 60px 60px;
+    }
+
+    .needypeople-section .needy-content h2 {
+        font-size: 32px;
+    }
+
+    /* --- FOOTER --- */
+    .quicklink-footer {
+        padding-left: 0;
+        padding-top: 30px;
+    }
+
+    .footer-content {
+        padding-top: 150px;
+    }
+
+    .footer-section .row>[class*='col-lg'] {
+        margin-bottom: 30px;
+    }
+}
+
+/* For MAX 1199px — Tablet */
+
+@media (max-width: 1199px) {
+
+    /* --- HEADER / NAV --- */
+    .header-wrapper {
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .satabdi-logo {
+        width: 120px;
+        height: auto;
+    }
+
+    .navbar-nav {
+        padding: 15px 0;
+    }
+
+    .navbar-collapse {
+        background-color: #F0FFFC;
+        padding: 10px 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        margin-top: 10px;
+    }
+
+    .navbar-collapse .navbar-nav {
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .header-content .btn-warning {
+        margin-top: 10px;
+    }
+
+    /* --- HERO --- */
+    .hero-section .row {
+        flex-direction: column;
+    }
+
+    .hero-section .col-lg-5,
+    .hero-section .col-lg-7 {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .hero-content {
+        padding: 0 20px;
+    }
+
+    .hero-carousel {
+        width: 100%;
+        margin-right: 0;
+        padding-top: 20px;
+    }
+
+    .hero-text {
+        padding-top: 30px;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 44px;
+    }
+
+    .hero-text svg {
+        margin: 0 auto;
+        display: block;
+        width: 260px;
+    }
+
+    .hero-benifit {
+        justify-content: center;
+        padding-bottom: 30px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 52px;
+    }
+
+    .hero-button {
+        justify-content: center;
+    }
+
+    .hero-owl-carousel .owl-dots {
+        left: 0;
+        bottom: -20px;
+        top: auto;
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .hero-owl-carousel .owl-dot.active span {
+        height: 10px !important;
+        width: 36px !important;
+        border-radius: 6px;
+    }
+
+    .productimg-wrapper::before,
+    .productimg-wrapper::after {
+        width: 70px;
+        height: 70px;
+    }
+
+    /* --- STORY --- */
+    .story-section {
+        padding-top: 60px;
+    }
+
+    .story-section .col-lg-7,
+    .story-section .col-lg-5 {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .storytext-left h1 {
+        font-size: 32px;
+    }
+
+    .storytext-left .story-img1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .storyright-button {
+        flex-wrap: wrap;
+    }
+
+    .storytext-right .story-img2 {
+        width: 100%;
+        height: auto;
+        max-height: 400px;
+        object-fit: cover;
+    }
+
+    .story-count {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .count-details {
+        flex: 1 1 45%;
+    }
+
+    /* --- SERVICE --- */
+    .service-section {
+        padding-top: 60px;
+    }
+
+    .service-section .row.g-0 {
+        flex-wrap: wrap;
+    }
+
+    .serivceleft-box {
+        width: 100%;
+        order: 2;
+    }
+
+    .serivceright-box {
+        width: 100%;
+        order: 1;
+        height: auto;
+        padding: 40px 30px;
+        border-radius: 12px;
+    }
+
+    .serivceright-box::before {
+        display: none;
+    }
+
+    .serivceright-box h1 {
+        font-size: 28px;
+        width: 100%;
+        height: auto;
+    }
+
+    .serivceright-box h6 {
+        width: 100%;
+        height: auto;
+    }
+
+    .serviceleft-text {
+        padding-top: 0;
+    }
+
+    .custom-servicecard {
+        height: auto;
+        min-height: unset;
+        border-radius: 20px 20px 0 0;
+    }
+
+    .cardbody-left {
+        padding-top: 80px;
+        padding-left: 20px;
+    }
+
+    .cardbody-right .service-img {
+        width: 160px;
+        height: auto;
+    }
+
+    .customcard-lefticon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .customcard-lefticon svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    .serivceright-box .row {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+    }
+
+    /* --- ACTIVITY --- */
+    .activity-content .social-img {
+        height: 340px;
+    }
+
+    .activity-content .activity-inner {
+        padding-top: 60px;
+    }
+
+    .activity-inner>.d-flex {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .activity-content h1 {
+        font-size: 30px;
+    }
+
+    .activity-content .btn-outline-info {
+        margin-left: 0;
+        align-self: flex-start;
+    }
+
+    .activity-section {
+        margin-bottom: 80px;
+    }
+
+    .activity-carousel .col-lg-4 {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+        margin-bottom: 24px;
+    }
+
+    /* --- WHY DONATE --- */
+    .why-donate-img {
+        display: none;
+    }
+
+    .why-donate .row>.offset-lg-6 {
+        display: none;
+    }
+
+    .why-donate .row>.col-lg-6 {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .donate-text {
+        padding: 40px 20px;
+    }
+
+    .donatorsright-content h1 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .donatorsright-content {
+        padding: 0;
+    }
+
+    /* --- PROGRAMME --- */
+    .programme-section {
+        padding-top: 80px;
+    }
+
+    .programme-content h1 {
+        font-size: 28px;
+        display: block;
+    }
+
+    .programme-content>div>div {
+        flex-direction: column;
+        gap: 14px;
+        align-items: flex-start;
+    }
+
+    .carousel-abc {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    /* --- NEEDY --- */
+    .needypeople-section {
+        max-width: 95%;
+        border-radius: 14px;
+    }
+
+    .needy-content {
+        padding: 40px 30px 60px 30px;
+    }
+
+    .needypeople-section .needy-content h2 {
+        font-size: 28px;
+    }
+
+    /* --- FOOTER --- */
+    .footer-content {
+        padding-top: 120px;
+    }
+
+    .footer-content .col-lg-3 {
+        width: 50%;
+        max-width: 50%;
+        flex: 0 0 50%;
+        margin-bottom: 30px;
+    }
+
+    .quicklink-footer {
+        padding-left: 0;
+    }
+
+    .footer-section .footer-contact p {
+        font-size: 15px;
+    }
+}
+
+/* For MAX 991px — Tablet portrait */
+
+@media (max-width: 991px) {
+
+    /* --- HEADER --- */
+    .header-wrapper {
+        padding: 8px 0;
+    }
+
+    .satabdi-logo {
+        width: 100px;
+        height: auto;
+    }
+
+    .navbar-toggler {
+        border: 1px solid #0092E2;
+    }
+
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%230092E2' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    .header-content .btn-warning {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    /* --- HERO --- */
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 44px;
+    }
+
+    .hero-benifit h6 {
+        font-size: 14px;
+        max-width: 240px;
+    }
+
+    .hero-button .btn-outline-info,
+    .hero-button .btn-warning {
+        font-size: 15px;
+        padding: 10px 14px;
+    }
+
+    /* --- STORY --- */
+    .story-section {
+        padding-top: 50px;
+    }
+
+    .storytext-left h1 {
+        font-size: 28px;
+    }
+
+    .storytext-left h6 {
+        font-size: 14px;
+    }
+
+    .story-count .count-details h1 {
+        font-size: 28px;
+    }
+
+    .story-count .count-details h6 {
+        font-size: 15px;
+    }
+
+    .storyright-button .btn-outline-info,
+    .storytext-right .btn-warning {
+        font-size: 15px;
+    }
+
+    /* --- SERVICE --- */
+    .serivceright-box {
+        padding: 30px 20px;
+    }
+
+    .serivceright-box h1 {
+        font-size: 24px;
+    }
+
+    .serivceright-box h6 {
+        font-size: 14px;
+        padding-bottom: 30px;
+    }
+
+    .cardbody-left h6 {
+        font-size: 18px;
+    }
+
+    .cardbody-left p {
+        font-size: 13px;
+    }
+
+    .cardbody-right .service-img {
+        width: 130px;
+    }
+
+    /* --- ACTIVITY --- */
+    .activity-content .social-img {
+        height: 280px;
+    }
+
+    .activity-content .activity-inner {
+        padding-top: 40px;
+    }
+
+    .activity-content h1 {
+        font-size: 26px;
+    }
+
+    .activity-carousel .col-lg-4 {
+        width: 100%;
+    }
+
+    /* --- WHY DONATE --- */
+    .donatorsright-content h1 {
+        font-size: 24px;
+        line-height: 34px;
+    }
+
+    .donatorsright-content .ms-5 {
+        margin-left: 0 !important;
+    }
+
+    .donatorsright-content .py-4 {
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+    }
+
+    .donatorsright-icon .d-flex {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .donatorsright-icon img {
+        width: 40px;
+        height: auto;
+    }
+
+    .donatorsright-icon h6 {
+        font-size: 16px;
+    }
+
+    .donatorsright-icon p {
+        font-size: 14px;
+    }
+
+    /* --- PROGRAMME --- */
+    .programme-section {
+        padding-top: 60px;
+    }
+
+    .programme-content h1 {
+        font-size: 24px;
+    }
+
+    .programme-content .btn-outline-info {
+        font-size: 15px;
+        padding: 10px 18px;
+    }
+
+    .programme-owl-carousel {
+        padding-top: 30px;
+        padding-bottom: 60px;
+    }
+
+    .programme-content .programme-owl-carousel h6 {
+        font-size: 16px;
+    }
+
+    .programme-owl-carousel .programme-details p {
+        font-size: 10px;
+    }
+
+    /* --- NEEDY --- */
+    .needypeople-section {
+        max-width: 100%;
+        border-radius: 0;
+        margin-bottom: -60px;
+    }
+
+    .needy-content {
+        padding: 40px 20px 60px 20px;
+    }
+
+    .needypeople-section .needy-content h2 {
+        font-size: 24px;
+    }
+
+    /* --- FOOTER --- */
+    .footer-content {
+        padding-top: 80px;
+    }
+
+    .footer-content .col-lg-3 {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .quicklink-footer {
+        padding-left: 0;
+    }
+
+    .social-icons {
+        padding-bottom: 40px;
+    }
+
+    .activity-footer img {
+        height: auto;
+        width: 80px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+}
+
+/* For MAX 767px — Large mobile phones */
+
+@media (max-width: 767px) {
+
+    /* --- HEADER --- */
+    .satabdi-logo {
+        width: 90px;
+    }
+
+    /* --- HERO --- */
+    .hero-content {
+        padding: 0 15px;
+    }
+
+    .hero-carousel {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .hero-text {
+        padding-top: 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .hero-text svg {
+        width: 200px;
+    }
+
+    .hero-benifit {
+        gap: 12px;
+        padding-bottom: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-benifit .herotext-img {
+        padding-top: 16px;
+        max-width: 80px;
+    }
+
+    .hero-benifit .hero-benifit-text {
+        padding-top: 0;
+    }
+
+    .hero-benifit h1 {
+        font-size: 42px;
+    }
+
+    .hero-benifit h6 {
+        font-size: 14px;
+        max-width: 100%;
+    }
+
+    .hero-button {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .hero-button .btn-outline-info,
+    .hero-button .btn-warning {
+        font-size: 15px;
+        padding: 12px 16px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    /* --- STORY --- */
+    .story-section {
+        padding-top: 40px;
+    }
+
+    .story-section::before {
+        display: none;
+    }
+
+    .storytext-left h1 {
+        font-size: 24px;
+    }
+
+    .storytext-left h6 {
+        font-size: 13px;
+        padding-top: 14px;
+        padding-bottom: 14px;
+    }
+
+    .story-count {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .count-details {
+        flex: 1 1 100%;
+    }
+
+    .story-count .count-details h1 {
+        font-size: 34px;
+        height: auto;
+        width: 100%;
+    }
+
+    .story-count .count-details h6 {
+        font-size: 16px;
+        height: auto;
+        width: 100%;
+    }
+
+    .storyright-button {
+        flex-direction: column;
+        gap: 10px;
+        padding-bottom: 18px;
+    }
+
+    .storyright-button .btn-outline-info,
+    .storytext-right .btn-warning {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+        font-size: 15px;
+    }
+
+    .story-lft-img {
+        height: 260px;
+    }
+
+    /* --- SERVICE --- */
+    .service-section {
+        padding-top: 40px;
+    }
+
+    .serivceright-box {
+        padding: 24px 16px 30px;
+    }
+
+    .serivceright-box h1 {
+        font-size: 22px;
+        padding-top: 10px;
+    }
+
+    .serivceright-box h6 {
+        font-size: 13px;
+        padding-bottom: 20px;
+    }
+
+    .serivceright-box .row {
+        gap: 8px;
+    }
+
+    .cardbody-left {
+        padding-top: 60px;
+        padding-left: 15px;
+    }
+
+    .cardbody-left h6 {
+        font-size: 16px;
+        padding-bottom: 12px;
+    }
+
+    .cardbody-left p {
+        font-size: 12px;
+        padding-bottom: 16px;
+    }
+
+    .cardbody-left .btn-outline-info {
+        font-size: 14px;
+        padding: 8px 14px;
+    }
+
+    .cardbody-right .service-img {
+        width: 110px;
+        padding-top: 15px;
+        padding-right: 10px;
+    }
+
+    .customcard-lefticon {
+        width: 76px;
+        height: 76px;
+    }
+
+    .customcard-lefticon svg {
+        width: 40px;
+        height: 40px;
+    }
+
+    .serivceright-box .row .col-lg-3 {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    /* --- ACTIVITY --- */
+    .activity-section {
+        margin-bottom: 60px;
+    }
+
+    .activity-content .social-img {
+        height: 220px;
+    }
+
+    .activity-content .activity-inner {
+        padding-top: 30px;
+    }
+
+    .activity-content h1 {
+        font-size: 22px;
+    }
+
+    .activity-carousel {
+        padding-top: 24px;
+    }
+
+    .activity-carousel .col-lg-4 {
+        margin-bottom: 20px;
+    }
+
+    .activity-content .custom-card {
+        padding: 8px;
+    }
+
+    .activity-carousel .custom-card h4 {
+        font-size: 17px;
+    }
+
+    .activity-carousel .custom-card p {
+        font-size: 13px;
+    }
+
+    .activity-carousel .custom-card .btn-warning {
+        font-size: 16px;
+    }
+
+    /* --- WHY DONATE --- */
+    .donate-text {
+        padding: 30px 15px;
+    }
+
+    .donatorsright-content h1 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .donatorsright-content .donators-badge {
+        font-size: 12px;
+        padding: 4px 14px;
+    }
+
+    .donatorsright-content .btn-warning {
+        width: 100%;
+        text-align: center;
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+
+    .donatorsright-content .partnerbg-img {
+        display: none;
+    }
+
+    .donatorsright-icon .d-flex {
+        gap: 10px;
+    }
+
+    .donatorsright-icon img {
+        width: 34px;
+    }
+
+    .donatorsright-icon h6 {
+        font-size: 15px;
+    }
+
+    /* --- PROGRAMME --- */
+    .programme-section {
+        padding-top: 50px;
+    }
+
+    .programme-content h1 {
+        font-size: 22px;
+    }
+
+    .programme-content .btn-outline-info {
+        font-size: 14px;
+        padding: 8px 14px;
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .programme-owl-carousel {
+        padding-top: 24px;
+        padding-bottom: 40px;
+    }
+
+    .programme-content .programme-owl-carousel h6 {
+        font-size: 14px;
+    }
+
+    .programme-owl-carousel .programme-details p {
+        font-size: 10px;
+    }
+
+    .programme-owl-carousel .owl-dots {
+        display: none;
+    }
+
+    /* --- NEEDY --- */
+    .needypeople-section {
+        max-width: 100%;
+        border-radius: 0;
+        margin-bottom: -50px;
+    }
+
+    .needy-content {
+        padding: 30px 16px 50px 16px;
+    }
+
+    .needypeople-section .needy-content h2 {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .needypeople-section .needy-content .btn-warning {
+        font-size: 15px;
+        padding: 10px 28px;
+    }
+
+    /* --- FOOTER --- */
+    .footer-section {
+        background-size: cover;
+    }
+
+    .footer-content {
+        padding-top: 60px;
+    }
+
+    .footerlogo svg {
+        width: 160px;
+        height: auto;
+    }
+
+    .footer-section .footer-contact p {
+        font-size: 14px;
+    }
+
+    .footer-section .footer-contact h6 {
+        font-size: 17px;
+    }
+
+    .quicklink-footer {
+        padding-left: 0;
+        padding-top: 20px;
+    }
+
+    .footer-section .quicklink-footer h5,
+    .activity-footer h5,
+    .footer-gallery h5 {
+        font-size: 20px;
+    }
+
+    .quicklink-footer ul li {
+        font-size: 14px;
+        padding-bottom: 12px;
+    }
+
+    .activity-footer p,
+    .activity-footer h6 {
+        font-size: 13px;
+    }
+
+    .social-icons {
+        padding-top: 14px;
+        padding-bottom: 30px;
+    }
+
+    .footer-gallery .row .col-6 img {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    /* --- FOOTER BOTTOM --- */
+    .footer-bottom .d-flex {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    /* --- SCROLL TOP BTN --- */
+    .scroll-top-btn {
+        bottom: 20px;
+        right: 20px;
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
+    }
+}
+
+/* For MAX 575px — Small mobile phones */
+
+@media (max-width: 575px) {
+
+    /* --- HEADER --- */
+    .satabdi-logo {
+        width: 80px;
+    }
+
+    /* --- HERO --- */
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 36px;
+    }
+
+    .hero-benifit h6 {
+        font-size: 13px;
+    }
+
+    .hero-button .btn-outline-info,
+    .hero-button .btn-warning {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .hero-owl-carousel .owl-dots {
+        display: none;
+    }
+
+    /* --- STORY --- */
+    .story-lft-img {
+        height: 200px;
+        border-radius: 20px 0 20px 0;
+    }
+
+    .storytext-left h1 {
+        font-size: 20px;
+    }
+
+    .story-count .count-details h1 {
+        font-size: 28px;
+    }
+
+    .story-count .count-details h6 {
+        font-size: 14px;
+    }
+
+    /* --- SERVICE --- */
+    .custom-cardbody {
+        flex-direction: column !important;
+    }
+
+    .cardbody-right {
+        display: flex;
+        justify-content: center;
+    }
+
+    .cardbody-right .service-img {
+        width: 180px;
+        padding: 10px;
+    }
+
+    /* --- ACTIVITY --- */
+    .activity-content .social-img {
+        height: 180px;
+    }
+
+    .activity-content h1 {
+        font-size: 20px;
+    }
+
+    /* --- WHY DONATE --- */
+    .donatorsright-content h1 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    /* --- PROGRAMME --- */
+    .programme-content h1 {
+        font-size: 20px;
+    }
+
+    .programme-content .programme-owl-carousel h6 {
+        font-size: 13px;
+    }
+
+    /* --- NEEDY --- */
+    .needypeople-section .needy-content h2 {
+        font-size: 18px;
+    }
+
+    .needypeople-section .needy-content .btn-warning {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    /* --- FOOTER --- */
+    .footer-content {
+        padding-top: 50px;
+    }
+
+    .footericonset p {
+        font-size: 13px;
+        word-break: break-word;
+    }
+
+    .social-icons .social {
+        width: 38px;
+        height: 38px;
+        padding-top: 5px;
+        padding-left: 5px;
+    }
+
+    .social-icons .social svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .footer-gallery .row {
+        row-gap: 8px;
+    }
+}
+
+/* For MAX 400px — Very small phones */
+
+@media (max-width: 400px) {
+
+    .hero-text h1 {
+        font-size: 22px;
+    }
+
+    .hero-benifit h1 {
+        font-size: 30px;
+    }
+
+    .storytext-left h1 {
+        font-size: 18px;
+    }
+
+    .serivceright-box h1 {
+        font-size: 18px;
+    }
+
+    .needypeople-section .needy-content h2 {
+        font-size: 16px;
+    }
+
+    .programme-content h1 {
+        font-size: 18px;
+    }
+
+    .donatorsright-content h1 {
+        font-size: 18px;
+    }
+
+    .needy-content {
+        padding: 24px 12px 40px 12px;
+    }
+
+    .activity-content h1 {
+        font-size: 18px;
+    }
+}
